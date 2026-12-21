@@ -13,11 +13,7 @@ function main() {
         return;
       }
       const note = store.add(text);
-<<<<<<< HEAD
-      console.log(`Added note #${note.id}: ${note.text} — ${store.all().length} notes total`);      
-=======
-      console.log(`Saved note #${note.id}: "${note.text}"`);
->>>>>>> origin/feature-b
+      console.log(`Saved note #${note.id}: "${note.text}" — ${store.all().length} notes total`);
       break;
     }
     case "list": {
